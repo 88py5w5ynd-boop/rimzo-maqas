@@ -6,7 +6,7 @@
 <title>مقاس — هدوم يومية في العطارين، إسكندرية</title>
 <meta name="description" content="محل هدوم يومية في العطارين، إسكندرية. مقاسات من S لـ XXL، أسعار من 150 جنيه، استبدال 14 يوم، وتوصيل داخل إسكندرية.">
 <meta name="theme-color" content="#F6F2EA">
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314110E'/%3E%3Cpath d='M9 22V10h4l3 6 3-6h4v12h-3.2v-7l-2.6 5h-2.4l-2.6-5v7z' fill='%23F6F2EA'/%3E%3C/svg%3E">
 </head>
 <body>
@@ -16,6 +16,12 @@
 <header class="hdr">
   <div class="wrap hdr__in">
     <a class="brand" href="#top">مقاس<span class="brand__dot">.</span></a>
+    <nav class="nav" aria-label="أقسام الموقع">
+      <a href="#products">المنتجات</a>
+      <a href="#sizes">المقاسات</a>
+      <a href="#delivery">التوصيل</a>
+      <a href="#visit">الفرع</a>
+    </nav>
     <a class="btn btn--sm" href="https://wa.me/201000000000" aria-label="اطلب على واتساب" target="_blank" rel="noopener">اطلب على واتساب</a>
   </div>
 </header>
@@ -71,9 +77,20 @@
           <div class="card__body">
             <h3>سنيكرز رمادي</h3>
             <p class="meta">مقاسات <span class="n">39–46</span> · شبك بيتنفس</p>
+            <div class="szs" role="group" aria-label="اختار المقاس">
+                <button type="button" class="sz" aria-pressed="false">39</button>
+                <button type="button" class="sz" aria-pressed="false">40</button>
+                <button type="button" class="sz" aria-pressed="false">41</button>
+                <button type="button" class="sz" aria-pressed="false">42</button>
+                <button type="button" class="sz" aria-pressed="false">43</button>
+                <button type="button" class="sz" aria-pressed="false">44</button>
+                <button type="button" class="sz" aria-pressed="false">45</button>
+                <button type="button" class="sz" aria-pressed="false">46</button>
+            </div>
+            <p class="szs__err" hidden>اختار المقاس الأول</p>
             <div class="card__foot">
               <span class="price">650 <small>ج.م</small></span>
-              <button class="order" data-name="سنيكرز رمادي" data-price="650" data-sizes="39,40,41,42,43,44,45,46">اطلب</button>
+              <a class="order" href="https://wa.me/201000000000?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%85%D9%82%D8%A7%D8%B3%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%B3%D9%86%D9%8A%D9%83%D8%B1%D8%B2%20%D8%B1%D9%85%D8%A7%D8%AF%D9%8A%20%E2%80%94%20650%20%D8%AC.%D9%85.%0A%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%3A%20%D9%84%D8%B3%D9%87%20%D9%85%D8%A7%20%D8%A7%D8%AE%D8%AA%D8%B1%D8%AA%D9%87%D9%88%D8%B4%0A%D8%A7%D9%84%D8%B9%D9%86%D9%88%D8%A7%D9%86%3A%20" target="_blank" rel="noopener" data-name="سنيكرز رمادي" data-price="650" data-sizes="39,40,41,42,43,44,45,46">اطلب</a>
             </div>
           </div>
         </article>
@@ -87,7 +104,7 @@
             <p class="meta">مقاس واحد · بيتظبط من ورا</p>
             <div class="card__foot">
               <span class="price">180 <small>ج.م</small></span>
-              <button class="order" data-name="كاب قطن" data-price="180" data-sizes="مقاس واحد">اطلب</button>
+              <a class="order" href="https://wa.me/201000000000?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%85%D9%82%D8%A7%D8%B3%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D9%83%D8%A7%D8%A8%20%D9%82%D8%B7%D9%86%20%E2%80%94%20180%20%D8%AC.%D9%85.%0A%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%3A%20%D9%85%D9%82%D8%A7%D8%B3%20%D9%88%D8%A7%D8%AD%D8%AF%0A%D8%A7%D9%84%D8%B9%D9%86%D9%88%D8%A7%D9%86%3A%20" target="_blank" rel="noopener" data-name="كاب قطن" data-price="180" data-sizes="مقاس واحد">اطلب</a>
             </div>
           </div>
         </article>
@@ -101,7 +118,7 @@
             <p class="meta">تساع لابتوب 14 بوصة · جيب سوستة جوه</p>
             <div class="card__foot">
               <span class="price">320 <small>ج.م</small></span>
-              <button class="order" data-name="شنطة كتف" data-price="320" data-sizes="مقاس واحد">اطلب</button>
+              <a class="order" href="https://wa.me/201000000000?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%85%D9%82%D8%A7%D8%B3%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%B4%D9%86%D8%B7%D8%A9%20%D9%83%D8%AA%D9%81%20%E2%80%94%20320%20%D8%AC.%D9%85.%0A%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%3A%20%D9%85%D9%82%D8%A7%D8%B3%20%D9%88%D8%A7%D8%AD%D8%AF%0A%D8%A7%D9%84%D8%B9%D9%86%D9%88%D8%A7%D9%86%3A%20" target="_blank" rel="noopener" data-name="شنطة كتف" data-price="320" data-sizes="مقاس واحد">اطلب</a>
             </div>
           </div>
         </article>
@@ -113,9 +130,18 @@
           <div class="card__body">
             <h3>سنيكرز أحمر</h3>
             <p class="meta">مقاسات <span class="n">40–45</span> · جلد طبيعي</p>
+            <div class="szs" role="group" aria-label="اختار المقاس">
+                <button type="button" class="sz" aria-pressed="false">40</button>
+                <button type="button" class="sz" aria-pressed="false">41</button>
+                <button type="button" class="sz" aria-pressed="false">42</button>
+                <button type="button" class="sz" aria-pressed="false">43</button>
+                <button type="button" class="sz" aria-pressed="false">44</button>
+                <button type="button" class="sz" aria-pressed="false">45</button>
+            </div>
+            <p class="szs__err" hidden>اختار المقاس الأول</p>
             <div class="card__foot">
               <span class="price">490 <small>ج.م</small></span>
-              <button class="order" data-name="سنيكرز أحمر" data-price="490" data-sizes="40,41,42,43,44,45">اطلب</button>
+              <a class="order" href="https://wa.me/201000000000?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%85%D9%82%D8%A7%D8%B3%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%B3%D9%86%D9%8A%D9%83%D8%B1%D8%B2%20%D8%A3%D8%AD%D9%85%D8%B1%20%E2%80%94%20490%20%D8%AC.%D9%85.%0A%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%3A%20%D9%84%D8%B3%D9%87%20%D9%85%D8%A7%20%D8%A7%D8%AE%D8%AA%D8%B1%D8%AA%D9%87%D9%88%D8%B4%0A%D8%A7%D9%84%D8%B9%D9%86%D9%88%D8%A7%D9%86%3A%20" target="_blank" rel="noopener" data-name="سنيكرز أحمر" data-price="490" data-sizes="40,41,42,43,44,45">اطلب</a>
             </div>
           </div>
         </article>
@@ -127,9 +153,17 @@
           <div class="card__body">
             <h3>تيشيرت قطن أبيض</h3>
             <p class="meta">S لـ XXL · قطن 100%، تقيل شوية</p>
+            <div class="szs" role="group" aria-label="اختار المقاس">
+                <button type="button" class="sz" aria-pressed="false">S</button>
+                <button type="button" class="sz" aria-pressed="false">M</button>
+                <button type="button" class="sz" aria-pressed="false">L</button>
+                <button type="button" class="sz" aria-pressed="false">XL</button>
+                <button type="button" class="sz" aria-pressed="false">XXL</button>
+            </div>
+            <p class="szs__err" hidden>اختار المقاس الأول</p>
             <div class="card__foot">
               <span class="price">250 <small>ج.م</small></span>
-              <button class="order" data-name="تيشيرت قطن أبيض" data-price="250" data-sizes="S,M,L,XL,XXL">اطلب</button>
+              <a class="order" href="https://wa.me/201000000000?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%85%D9%82%D8%A7%D8%B3%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%AA%D9%8A%D8%B4%D9%8A%D8%B1%D8%AA%20%D9%82%D8%B7%D9%86%20%D8%A3%D8%A8%D9%8A%D8%B6%20%E2%80%94%20250%20%D8%AC.%D9%85.%0A%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%3A%20%D9%84%D8%B3%D9%87%20%D9%85%D8%A7%20%D8%A7%D8%AE%D8%AA%D8%B1%D8%AA%D9%87%D9%88%D8%B4%0A%D8%A7%D9%84%D8%B9%D9%86%D9%88%D8%A7%D9%86%3A%20" target="_blank" rel="noopener" data-name="تيشيرت قطن أبيض" data-price="250" data-sizes="S,M,L,XL,XXL">اطلب</a>
             </div>
           </div>
         </article>
@@ -141,9 +175,17 @@
           <div class="card__body">
             <h3>لوك كامل</h3>
             <p class="meta">تيشيرت + بنطلون + بوت + نضارة</p>
+            <div class="szs" role="group" aria-label="اختار المقاس">
+                <button type="button" class="sz" aria-pressed="false">S</button>
+                <button type="button" class="sz" aria-pressed="false">M</button>
+                <button type="button" class="sz" aria-pressed="false">L</button>
+                <button type="button" class="sz" aria-pressed="false">XL</button>
+                <button type="button" class="sz" aria-pressed="false">XXL</button>
+            </div>
+            <p class="szs__err" hidden>اختار المقاس الأول</p>
             <div class="card__foot">
               <span class="price"><span class="n">1,450</span> <small>ج.م</small></span>
-              <button class="order" data-name="لوك كامل" data-price="1450" data-sizes="S,M,L,XL,XXL">اطلب</button>
+              <a class="order" href="https://wa.me/201000000000?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%85%D9%82%D8%A7%D8%B3%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D9%84%D9%88%D9%83%20%D9%83%D8%A7%D9%85%D9%84%20%E2%80%94%201450%20%D8%AC.%D9%85.%0A%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%3A%20%D9%84%D8%B3%D9%87%20%D9%85%D8%A7%20%D8%A7%D8%AE%D8%AA%D8%B1%D8%AA%D9%87%D9%88%D8%B4%0A%D8%A7%D9%84%D8%B9%D9%86%D9%88%D8%A7%D9%86%3A%20" target="_blank" rel="noopener" data-name="لوك كامل" data-price="1450" data-sizes="S,M,L,XL,XXL">اطلب</a>
             </div>
           </div>
         </article>
@@ -257,6 +299,6 @@
   </div>
 </footer>
 
-<script src="script.js?v=3"></script>
+<script src="script.js?v=4"></script>
 </body>
 </html>

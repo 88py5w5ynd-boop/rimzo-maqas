@@ -1,18 +1,51 @@
 (function () {
   var WA = "201000000000";
 
-  // كل زر «اطلب» يفتح واتساب برسالة فيها اسم الحاجة وسعرها.
-  document.querySelectorAll(".order").forEach(function (btn) {
-    var name = btn.getAttribute("data-name");
-    var price = btn.getAttribute("data-price");
-    var sizes = btn.getAttribute("data-sizes") || "";
-    var msg =
-      "أهلاً مقاس، عايز أطلب: " + name + " — " + price + " ج.م.\n" +
-      (sizes ? "المقاسات المتاحة: " + sizes.replace(/,/g, " / ") + "\n" : "") +
-      "المقاس اللي عايزه: \nالعنوان: ";
-    btn.setAttribute("href", "https://wa.me/" + WA + "?text=" + encodeURIComponent(msg));
-    btn.setAttribute("target", "_blank");
-    btn.setAttribute("rel", "noopener");
+  function waHref(name, price, size) {
+    var msg = "أهلاً مقاس، عايز أطلب: " + name + " — " + price + " ج.م.\n" +
+              "المقاس: " + size + "\nالعنوان: ";
+    return "https://wa.me/" + WA + "?text=" + encodeURIComponent(msg);
+  }
+
+  // مقاس لكل منتج + رسالة واتساب فيها الاسم والسعر والمقاس
+  document.querySelectorAll(".card").forEach(function (card) {
+    var order = card.querySelector(".order");
+    if (!order) return;
+    var sizeChips = [].slice.call(card.querySelectorAll(".sz"));
+    var err = card.querySelector(".szs__err");
+    var picker = card.querySelector(".szs");
+    var picked = "";
+
+    function refresh() {
+      var name = order.getAttribute("data-name");
+      var price = order.getAttribute("data-price");
+      var single = order.getAttribute("data-sizes") === "مقاس واحد";
+      var size = picked || (single ? "مقاس واحد" : "لسه ما اخترتهوش");
+      order.setAttribute("href", waHref(name, price, size));
+    }
+
+    sizeChips.forEach(function (c) {
+      c.addEventListener("click", function () {
+        picked = c.textContent.trim();
+        sizeChips.forEach(function (o) {
+          o.setAttribute("aria-pressed", o === c ? "true" : "false");
+        });
+        if (err) err.hidden = true;
+        refresh();
+      });
+    });
+
+    order.addEventListener("click", function (e) {
+      if (sizeChips.length && !picked) {
+        e.preventDefault();
+        if (err) err.hidden = false;
+        if (picker) picker.scrollIntoView({ block: "center", behavior: "smooth" });
+        return;
+      }
+      refresh();
+    });
+
+    refresh();
   });
 
   // فلتر الأقسام
