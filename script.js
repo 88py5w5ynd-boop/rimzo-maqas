@@ -1,5 +1,5 @@
 (function () {
-  var WA = "201228457310";
+  var WA = "201000000000";
 
   // كل زر «اطلب» يفتح واتساب برسالة فيها اسم الحاجة وسعرها.
   document.querySelectorAll(".order").forEach(function (btn) {
