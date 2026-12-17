@@ -43,6 +43,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 }
 .hdr__in{display:flex;align-items:center;justify-content:space-between;gap:12px;height:60px}
 .brand{font-weight:800;font-size:24px;letter-spacing:-.02em;line-height:1}
+.hdr .brand{display:inline-flex;align-items:center;min-height:44px}
 .brand__dot{color:var(--accent)}
 .brand--sm{font-size:19px}
 
@@ -55,7 +56,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 }
 .btn:active{transform:scale(.98)}
 .btn--ghost{background:transparent;color:var(--ink);border-color:#CFC5B4}
-.btn--sm{min-height:38px;padding:0 16px;font-size:13px}
+.btn--sm{min-height:44px;padding:0 16px;font-size:13px;display:inline-flex;align-items:center}
 
 /* ---------- hero ---------- */
 .hero{padding:26px 0 0}
