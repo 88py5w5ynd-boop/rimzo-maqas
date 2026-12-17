@@ -11,9 +11,8 @@
       (sizes ? "المقاسات المتاحة: " + sizes.replace(/,/g, " / ") + "\n" : "") +
       "المقاس اللي عايزه: \nالعنوان: ";
     btn.setAttribute("href", "https://wa.me/" + WA + "?text=" + encodeURIComponent(msg));
-    btn.addEventListener("click", function () {
-      window.location.href = btn.getAttribute("href");
-    });
+    btn.setAttribute("target", "_blank");
+    btn.setAttribute("rel", "noopener");
   });
 
   // فلتر الأقسام

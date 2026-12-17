@@ -92,7 +92,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .chip{
   flex:0 0 auto;border:1px solid #D8CEBD;background:var(--card);
   border-radius:999px;padding:8px 15px;font-size:13.5px;font-weight:600;
-  color:#4A423B;white-space:nowrap;
+  color:#4A423B;white-space:nowrap;min-height:44px;display:inline-flex;align-items:center;
 }
 .chip.is-on{background:var(--ink);border-color:var(--ink);color:#F6F2EA}
 
@@ -114,7 +114,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 .price small{font-size:10.5px;font-weight:600;color:var(--muted)}
 .order{
   border:1px solid var(--ink);background:var(--ink);color:#F6F2EA;
-  border-radius:999px;padding:7px 13px;font-size:12.5px;font-weight:700;
+  border-radius:999px;padding:0 13px;font-size:12.5px;font-weight:700;
+  min-height:44px;display:inline-flex;align-items:center;justify-content:center;
 }
 .order:active{transform:scale(.97)}
 .grid__note{font-size:13px;color:var(--muted);padding:14px 0}
