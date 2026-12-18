@@ -209,3 +209,11 @@ button{font:inherit;color:inherit;cursor:pointer}
 @media (min-width:760px){
   [id]{scroll-margin-top:80px}
 }
+
+/* mobile readability */
+@media (max-width:520px){
+  .top{font-size:12.5px}
+  p.meta{font-size:12.5px}
+  p.note{font-size:14px}
+  p.grid__note{font-size:14px}
+}
