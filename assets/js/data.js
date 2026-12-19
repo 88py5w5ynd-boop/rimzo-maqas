@@ -13,10 +13,10 @@ window.DEFAULTS = {
     heroTitle: 'هدوم تلبسها كل يوم من غير تفكير',
     heroLead: 'قطن ثقيل مبيشفش، ألوان ثابتة مش بتغسل، ومقاسات من S لـ 3XL. اختار مقاسك ولونك وإحنا نبعتهولك.',
     cta: 'شوف القطع',
-    heroImg: 'assets/img/hero.webp?v=2',
+    heroImg: 'assets/img/hero.webp?v=3',
     aboutTitle: 'قطعة واحدة، مقاسها مضبوط',
     aboutText: 'بنختار القطعة اللي نلبسها إحنا الأول. لو مش هلبسها أسبوع كامل، مش بنبيعها.\nكل مقاس متقاس على جسم حقيقي، وجدول المقاسات تحت مكتوب بالسنتيمتر مش تقديرات.',
-    aboutImg: 'assets/img/about.webp?v=2'
+    aboutImg: 'assets/img/about.webp?v=3'
   },
   sizes: [
     { name: 'S', chest: '٩٦', length: '٦٨' },
@@ -26,12 +26,12 @@ window.DEFAULTS = {
     { name: '3XL', chest: '١٢٦', length: '٧٨' }
   ],
   products: [
-    { name: 'تيشيرت قطن ثقيل', price: 290, unit: 'للقطعة', img: 'assets/img/p1.webp?v=2', badge: 'الأكثر طلبًا', desc: 'قطن ٢٤٠ جرام، رقبة مضبوطة، ٤ ألوان.', sizes: ['S', 'M', 'L', 'XL', '3XL'], colors: ['أبيض', 'أسود', 'بيج', 'كحلي'] },
-    { name: 'كاب قطن', price: 180, unit: 'للقطعة', img: 'assets/img/p2.webp?v=2', badge: '', desc: 'كاب ٦ قطع، قابل للتعديل، مش بيهبط بعد الغسيل.', sizes: ['مقاس واحد'], colors: ['أسود', 'بيج', 'نبيتي'] },
-    { name: 'شنطة توت', price: 420, unit: 'للقطعة', img: 'assets/img/p3.webp?v=2', badge: 'جديد', desc: 'قماش توت ثقيل بحمالة كتف، بتشيل لابتوب ١٥ بوصة.', sizes: ['مقاس واحد'], colors: ['رمادي', 'بيج'] },
-    { name: 'سنيكرز جلد رمادي', price: 890, unit: 'للقطعة', img: 'assets/img/p4.webp?v=2', badge: '', desc: 'جلد صناعي خفيف، نعل مرن، مقاسات ٤٠ لـ ٤٥.', sizes: ['40', '41', '42', '43', '44', '45'], colors: ['رمادي'] },
-    { name: 'سنيكرز أحمر', price: 890, unit: 'للقطعة', img: 'assets/img/p5.webp?v=2', badge: '', desc: 'نفس الموديل بلون أحمر، خامة سهلة التنضيف.', sizes: ['40', '41', '42', '43', '44'], colors: ['أحمر'] },
-    { name: 'تيشيرت أوفر سايز', price: 340, unit: 'للقطعة', img: 'assets/img/p6.webp?v=2', badge: '', desc: 'قصّة واسعة، أكتاف مسدلة، نفس القطن الثقيل.', sizes: ['M', 'L', 'XL'], colors: ['أبيض', 'أسود'] }
+    { name: 'تيشيرت قطن ثقيل', price: 290, unit: 'للقطعة', img: 'assets/img/p1.webp?v=3', badge: 'الأكثر طلبًا', desc: 'قطن ٢٤٠ جرام، رقبة مضبوطة، ٤ ألوان.', sizes: ['S', 'M', 'L', 'XL', '3XL'], colors: ['أبيض', 'أسود', 'بيج', 'كحلي'] },
+    { name: 'كاب قطن', price: 180, unit: 'للقطعة', img: 'assets/img/p2.webp?v=3', badge: '', desc: 'كاب ٦ قطع، قابل للتعديل، مش بيهبط بعد الغسيل.', sizes: ['مقاس واحد'], colors: ['أسود', 'بيج', 'نبيتي'] },
+    { name: 'شنطة توت', price: 420, unit: 'للقطعة', img: 'assets/img/p3.webp?v=3', badge: 'جديد', desc: 'قماش توت ثقيل بحمالة كتف، بتشيل لابتوب ١٥ بوصة.', sizes: ['مقاس واحد'], colors: ['رمادي', 'بيج'] },
+    { name: 'سنيكرز جلد رمادي', price: 890, unit: 'للقطعة', img: 'assets/img/p4.webp?v=3', badge: '', desc: 'جلد صناعي خفيف، نعل مرن، مقاسات ٤٠ لـ ٤٥.', sizes: ['40', '41', '42', '43', '44', '45'], colors: ['رمادي'] },
+    { name: 'سنيكرز أحمر', price: 890, unit: 'للقطعة', img: 'assets/img/p5.webp?v=3', badge: '', desc: 'نفس الموديل بلون أحمر، خامة سهلة التنضيف.', sizes: ['40', '41', '42', '43', '44'], colors: ['أحمر'] },
+    { name: 'تيشيرت أوفر سايز', price: 340, unit: 'للقطعة', img: 'assets/img/p6.webp?v=3', badge: '', desc: 'قصّة واسعة، أكتاف مسدلة، نفس القطن الثقيل.', sizes: ['M', 'L', 'XL'], colors: ['أبيض', 'أسود'] }
   ],
   why: [
     { title: 'استبدال ١٤ يوم', text: 'المقاس مش مظبوط؟ استبدله في ١٤ يوم من الاستلام، من غير أسئلة.' },
