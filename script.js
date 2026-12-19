@@ -1,5 +1,5 @@
 (function () {
-  var WA = "";
+  var WA = "201000000000";
 
   function waHref(name, price, size) {
     var msg = "أهلاً مقاس، عايز أطلب: " + name + " — " + price + " ج.م.\n" +
