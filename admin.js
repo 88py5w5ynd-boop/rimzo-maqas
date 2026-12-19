@@ -775,7 +775,7 @@ window.ADMIN_CFG = {
       if (!name) { toast('اكتب الاسم', true); return false; }
       var target = it || { id: 'x' + Date.now().toString(36), priceTpl: (CFG.priceTpl || '{p}') };
       target.name = name;
-      target.price = o.price === '' ? 0 : Number(o.price);
+      if (ITEM_FIELDS.some(function (f) { return f.k === 'price'; })) target.price = o.price === '' ? 0 : Number(o.price);
       target.cat = o.cat || '';
       target.meta = String(o.meta || '').trim();
       target.badge = String(o.badge || '').trim();

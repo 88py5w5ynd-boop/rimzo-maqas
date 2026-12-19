@@ -36,7 +36,12 @@ window.SITE_CFG = {
     return d;
   }
 
-  function money(n) { return Number(n || 0).toLocaleString('en-US'); }
+  var AR = ['\u0660','\u0661','\u0662','\u0663','\u0664','\u0665','\u0666','\u0667','\u0668','\u0669'];
+  function money(n, ar) {
+    var t = Number(n || 0).toLocaleString('en-US');
+    if (!ar) return t;
+    return t.replace(/[0-9]/g, function (d) { return AR[+d]; }).replace(/,/g, '\u066C');
+  }
 
   function apply() {
     var d = get();
@@ -60,7 +65,6 @@ window.SITE_CFG = {
 
     /* عنوان الصفحة والوصف */
     if (d.meta) {
-      if (d.meta.title) document.title = d.meta.title;
       var md = document.querySelector('meta[name="description"]');
       if (md && d.meta.description) md.setAttribute('content', d.meta.description);
     }
@@ -71,6 +75,10 @@ window.SITE_CFG = {
       var id = el.getAttribute('data-filter');
       if (id === 'all') return;
       var c = cats.filter(function (x) { return x.id === id; })[0];
+      if (c) el.textContent = c.name;
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('[data-catname]'), function (el) {
+      var c = cats.filter(function (x) { return x.id === el.getAttribute('data-catname'); })[0];
       if (c) el.textContent = c.name;
     });
 
@@ -89,21 +97,29 @@ window.SITE_CFG = {
       var pEl = q('price');
       if (pEl && it.price != null) {
         var tpl = it.priceTpl || '{p}';
-        pEl.innerHTML = tpl.replace('{p}', money(it.price));
+        pEl.innerHTML = tpl.replace('{p}', money(it.price, it.priceAr));
       }
       var iEl = q('img');
       if (iEl) {
         if (it.img) { iEl.removeAttribute('srcset'); iEl.setAttribute('src', it.img); }
         if (it.alt) iEl.setAttribute('alt', it.alt);
       }
+      ['num', 'year', 'note'].forEach(function (f) {
+        var e3 = q(f);
+        if (e3 && it[f] != null && it[f] !== '') e3.textContent = it[f];
+      });
       var sEl = q('sizes');
       if (sEl && Array.isArray(it.sizes) && it.sizes.length) {
         sEl.innerHTML = it.sizes.map(function (s) {
           return '<button type="button" class="sz" aria-pressed="false">' + String(s).replace(/[<>&]/g, '') + '</button>';
         }).join('');
       }
+      if (root.hasAttribute('data-name') && it.name != null) root.setAttribute('data-name', it.name);
+      if (root.hasAttribute('data-price') && it.price != null) root.setAttribute('data-price', it.price);
       var oEl = q('order');
       if (oEl) {
+        if (oEl.hasAttribute('data-svc') && it.name != null) oEl.setAttribute('data-svc', it.name);
+        if (oEl.hasAttribute('aria-label') && it.name != null) oEl.setAttribute('aria-label', 'أضف ' + it.name);
         if (it.name != null) oEl.setAttribute('data-name', it.name);
         if (it.price != null) oEl.setAttribute('data-price', it.price);
         if (Array.isArray(it.sizes) && it.sizes.length) oEl.setAttribute('data-sizes', it.sizes.join(','));
