@@ -1,312 +1,379 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title data-t="t.meta.1">مقاس — هدوم يومية في العطارين، إسكندرية</title>
-<meta name="description" content="محل هدوم يومية في العطارين، إسكندرية. مقاسات من S لـ XXL، أسعار من 150 جنيه، استبدال 14 يوم، وتوصيل داخل إسكندرية.">
-<meta name="theme-color" content="#F6F2EA">
-<script src="cloud.js?v=3"></script>
-<link rel="stylesheet" href="style.css?v=9">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314110E'/%3E%3Cpath d='M9 22V10h4l3 6 3-6h4v12h-3.2v-7l-2.6 5h-2.4l-2.6-5v7z' fill='%23F6F2EA'/%3E%3C/svg%3E">
+<title>مقاس — هدوم يومية في العطارين، إسكندرية</title>
+<meta name="description" content="مقاس: هدوم يومية قطن وكتان من S لـ XXL، سنيكرز وكابات وشنط. توصيل داخل إسكندرية، دفع عند الاستلام، واستبدال ١٤ يوم.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111'/%3E%3Ctext x='16' y='24' font-size='20' text-anchor='middle' fill='%23fff' font-family='sans-serif'%3EM%3C/text%3E%3C/svg%3E">
+<style>
+@font-face{font-family:'Mq';src:url('font-ar.woff2') format('woff2');font-weight:400 900;font-display:swap}
+:root{
+  --ink:#111214; --paper:#f6f4ef; --white:#fff; --line:#111214; --grey:#6f7075;
+  --lime:#d6f24b; --blue:#1f3fd8;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'Mq',system-ui,sans-serif;font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased}
+h1,h2,h3{margin:0;line-height:1.05;font-weight:800;letter-spacing:-.02em}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1200px,100% - 36px);margin-inline:auto}
+.small{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:700}
+
+/* header */
+.top{position:sticky;top:0;z-index:40;background:var(--paper);border-bottom:2px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.brand{font-size:26px;font-weight:800;letter-spacing:-.03em}
+.brand i{display:inline-block;width:10px;height:10px;background:var(--lime);border:2px solid var(--ink);margin-inline-start:5px;font-style:normal}
+.nav{margin-inline-start:auto;display:flex;gap:20px;font-size:14.5px;font-weight:700}
+.nav a{padding-block:4px}
+.nav a:hover{box-shadow:inset 0 -6px 0 var(--lime)}
+.cta{background:var(--ink);color:#fff;padding:10px 16px;font-size:13.5px;font-weight:800;border:2px solid var(--ink);cursor:pointer;font-family:inherit}
+.cta:hover{background:var(--lime);color:var(--ink)}
+@media(max-width:880px){.nav{display:none}}
+
+/* hero */
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(18px,3vw,40px);padding-block:clamp(22px,4vw,44px);align-items:center}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(38px,8.6vw,86px);letter-spacing:-.04em}
+.hero h1 span{display:inline-block;background:var(--lime);padding:0 8px;border:2px solid var(--ink)}
+.hero p{font-size:clamp(15px,2.4vw,18px);margin:18px 0 22px;max-width:40ch;color:#2c2d31}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;font-weight:800;font-size:15.5px;border:2px solid var(--ink);cursor:pointer;font-family:inherit;background:transparent}
+.btn--solid{background:var(--ink);color:#fff}
+.btn--solid:hover{background:var(--lime);color:var(--ink)}
+.btn--ghost:hover{background:var(--lime)}
+.heroShot img{width:100%;height:auto;border:2px solid var(--ink)}
+
+/* ticker */
+.ticker{background:var(--ink);color:#fff;border-block:2px solid var(--ink);overflow:hidden}
+.ticker .wrap{display:flex;gap:28px;flex-wrap:wrap;padding-block:10px;font-size:13px;font-weight:700;letter-spacing:.04em}
+.ticker span{display:flex;align-items:center;gap:8px}
+.ticker span::before{content:"";width:6px;height:6px;background:var(--lime);display:block}
+
+/* products */
+section{padding-block:clamp(34px,5.5vw,64px)}
+.head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:22px;border-bottom:2px solid var(--line);padding-bottom:14px}
+.head h2{font-size:clamp(26px,5vw,46px)}
+.head p{margin:6px 0 0;color:#3b3c40;max-width:48ch;font-size:15px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.chip{border:2px solid var(--ink);background:transparent;font-family:inherit;font-weight:800;font-size:13.5px;padding:7px 14px;cursor:pointer}
+.chip.on{background:var(--ink);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media(max-width:980px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+.card{border:2px solid var(--ink);background:var(--white);display:flex;flex-direction:column}
+.card figure{margin:0;aspect-ratio:4/5;overflow:hidden;border-bottom:2px solid var(--ink);background:#e8e5dd}
+.card figure img{width:100%;height:100%;object-fit:cover}
+.card .body{padding:14px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-size:19px;letter-spacing:-.01em}
+.card .spec{font-size:13px;color:var(--grey);font-weight:700}
+.sizes{display:flex;gap:6px;flex-wrap:wrap}
+.sz{border:1.5px solid var(--ink);background:transparent;font-family:inherit;font-size:12.5px;font-weight:700;padding:3px 8px;cursor:pointer}
+.sz.on{background:var(--ink);color:#fff}
+.foot{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:10px;border-top:1.5px dashed #c9c6bd}
+.price{font-weight:800;font-size:18px}
+.price small{font-size:12px;font-weight:700}
+.buy{background:var(--lime);border:2px solid var(--ink);font-family:inherit;font-weight:800;font-size:13.5px;padding:7px 14px;cursor:pointer}
+.buy:hover{background:var(--ink);color:#fff}
+
+/* size table */
+.sizesec{background:var(--white);border-block:2px solid var(--line)}
+.tbl{width:100%;border-collapse:collapse;font-size:15px}
+.tbl th{background:var(--ink);color:#fff;font-size:12px;letter-spacing:.1em;text-transform:uppercase;padding:10px;text-align:start}
+.tbl td{padding:11px 10px;border-bottom:1.5px solid #ddd9d0}
+.tbl tr:last-child td{border:0}
+.note{font-size:13.5px;color:var(--grey);margin-top:12px}
+
+/* info */
+.infogrid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:2px solid var(--ink);background:var(--white)}
+@media(max-width:820px){.infogrid{grid-template-columns:1fr}}
+.infogrid div{padding:20px;border-inline-end:2px solid var(--ink)}
+.infogrid div:last-child{border:0}
+.infogrid b{display:block;font-size:17px;margin-bottom:4px}
+.infogrid span{font-size:14.5px;color:#3b3c40}
+
+/* order */
+.order{background:var(--ink);color:#fff}
+.order .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(22px,4vw,52px);align-items:start}
+@media(max-width:900px){.order .wrap{grid-template-columns:1fr}}
+.order h2{font-size:clamp(26px,5vw,44px)}
+.order p{color:#c8c8cc}
+.order ul{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:8px;font-size:15px;color:#dcdce0}
+.order li::before{content:"—";color:var(--lime);margin-inline-end:8px}
+form{background:var(--white);color:var(--ink);padding:clamp(18px,3vw,28px)}
+.field{display:grid;gap:5px;margin-bottom:13px}
+.field label{font-size:13px;font-weight:800}
+.field input,.field select,.field textarea{font-family:inherit;font-size:16px;padding:12px;border:2px solid var(--ink);background:var(--paper);width:100%;color:var(--ink)}
+.field input:focus,.field select:focus,.field textarea:focus{outline:3px solid var(--lime);outline-offset:0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:540px){.two{grid-template-columns:1fr}}
+form button{width:100%;padding:15px;border:2px solid var(--ink);background:var(--lime);color:var(--ink);font-family:inherit;font-weight:800;font-size:16.5px;cursor:pointer;margin-top:4px}
+form button:hover{background:var(--ink);color:#fff}
+.done{display:none;padding:18px 4px}
+.done.on{display:block}
+.done b{display:block;font-size:19px;margin-bottom:6px}
+.done p{color:#3b3c40;margin:0;font-size:15px}
+
+footer{background:var(--ink);color:#a8a8ad;padding-block:28px;font-size:13px;border-top:2px solid #333}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
+footer b{color:#fff;font-size:17px}
+.demo{color:#7c7c82;font-size:12px}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .55s ease,transform .55s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}}
+@media print{.reveal{opacity:1!important;transform:none!important}}
+</style>
 </head>
 <body>
 
-<div class="top" data-t="t.top.1">توصيل داخل إسكندرية · استبدال 14 يوم · دفع عند الاستلام</div>
-
-<header class="hdr">
-  <div class="wrap hdr__in">
-    <a class="brand" href="#top">مقاس<span class="brand__dot" data-t="t.header-hdr.1">.</span></a>
-    <nav class="nav" aria-label="أقسام الموقع">
-      <a href="#products" data-t="t.nav-nav.1">المنتجات</a>
-      <a href="#sizes" data-t="t.nav-nav.2">المقاسات</a>
-      <a href="#delivery" data-t="t.nav-nav.3">التوصيل</a>
-      <a href="#visit" data-t="t.nav-nav.4">الفرع</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">مقاس<i></i></a>
+    <nav class="nav">
+      <a href="#products">المنتجات</a>
+      <a href="#sizes">المقاسات</a>
+      <a href="#delivery">التوصيل</a>
+      <a href="#order">الطلب</a>
     </nav>
-    <a class="btn btn--sm" href="https://wa.me/201000000000" aria-label="اطلب على واتساب" target="_blank" rel="noopener" data-t="t.header-hdr.2">اطلب على واتساب</a>
+    <a class="cta" href="#order">اطلب على واتساب</a>
   </div>
 </header>
 
-<main id="top">
-
+<main>
   <section class="hero">
     <div class="wrap">
-      <p class="eyebrow" data-t="t.section-hero.1">لبس يومي · العطارين، إسكندرية</p>
-      <h1 data-t="t.section-hero.2">هدوم تلبسها كل يوم،<br>مش لبس مناسبات.</h1>
-      <p class="lead" data-t="t.section-hero.3">قطن وكتان، مقاسات من S لـ XXL، وأسعار من 150 جنيه. لو المقاس أو اللون مش مناسب، تقدر تستبدله خلال 14 يوم وفق شروط الاستبدال.</p>
-      <div class="hero__cta">
-        <a class="btn" href="#products" data-t="t.section-hero.4">شوف المنتجات</a>
-        <a class="btn btn--ghost" href="#visit" data-t="t.section-hero.5">الفرع والمواعيد</a>
-      </div>
-      <figure class="hero__img">
-        <img src="img/hero.webp" alt="تيشيرتات بألوان مختلفة معلقة في المحل" width="900" height="600" fetchpriority="high" decoding="async" data-img="i1">
-      </figure>
-    </div>
-  </section>
-
-  <section class="facts" aria-label="معلومات سريعة">
-    <div class="wrap facts__grid">
-      <div class="fact"><strong>توصيل <span class="n" data-t="t.section-facts.1">2–4</span> أيام عمل</strong><span data-t="t.section-facts.2">داخل إسكندرية</span></div>
-      <div class="fact"><strong data-t="t.section-facts.3">دفع عند الاستلام</strong><span data-t="t.section-facts.4">تدفع لما يوصلك</span></div>
-      <div class="fact"><strong data-t="t.section-facts.5">استبدال 14 يوم</strong><span data-t="t.section-facts.6">بالفاتورة، من غير تعقيد</span></div>
-      <div class="fact"><strong>مقاسات <span class="n" data-t="t.section-facts.7">S–XXL</span></strong><span data-t="t.section-facts.8">وكوتشي من 39 لـ 46</span></div>
-    </div>
-  </section>
-
-  <section class="sec" id="products">
-    <div class="wrap">
-      <div class="sec__head">
-        <h2 data-t="t.products.1">المنتجات</h2>
-        <p data-t="t.products.2">اللي موجود في المحل دلوقتي. اختار المقاس واضغط «اطلب»، والرسالة بتوصلنا على واتساب على طول.</p>
-      </div>
-
-      <div class="chips" role="tablist" aria-label="أقسام المنتجات">
-        <button class="chip is-on" data-filter="all" role="tab" aria-selected="true" data-t="t.products.3">الكل</button>
-        <button class="chip" data-filter="sneakers" role="tab" aria-selected="false" data-t="t.products.4">سنيكرز</button>
-        <button class="chip" data-filter="caps" role="tab" aria-selected="false" data-t="t.products.5">كابات</button>
-        <button class="chip" data-filter="bags" role="tab" aria-selected="false" data-t="t.products.6">شنط</button>
-        <button class="chip" data-filter="tees" role="tab" aria-selected="false" data-t="t.products.7">تيشيرتات</button>
-        <button class="chip" data-filter="looks" role="tab" aria-selected="false" data-t="t.products.8">لوك كامل</button>
-      </div>
-
-      <div class="grid" id="grid">
-
-        <article class="card" data-cat="sneakers" data-prod="p1">
-          <div class="card__img card__img--fit">
-            <span class="badge" data-f="badge" hidden style="position:absolute;top:10px;inset-inline-start:10px;background:#14110E;color:#F6F2EA;font:700 12px/1 system-ui;padding:6px 10px;border-radius:999px;letter-spacing:.02em"></span>
-            <img src="img/sneaker-grey.webp" alt="سنيكرز رمادي بخط برتقالي" width="600" height="480" loading="lazy" decoding="async" data-f="img">
-          </div>
-          <div class="card__body">
-            <h3 data-f="name">سنيكرز رمادي</h3>
-            <p class="meta" data-f="meta">مقاسات <span class="n">39–46</span> · شبك بيتنفس</p>
-            <div class="szs" role="group" aria-label="اختار المقاس" data-f="sizes">
-                <button type="button" class="sz" aria-pressed="false">39</button>
-                <button type="button" class="sz" aria-pressed="false">40</button>
-                <button type="button" class="sz" aria-pressed="false">41</button>
-                <button type="button" class="sz" aria-pressed="false">42</button>
-                <button type="button" class="sz" aria-pressed="false">43</button>
-                <button type="button" class="sz" aria-pressed="false">44</button>
-                <button type="button" class="sz" aria-pressed="false">45</button>
-                <button type="button" class="sz" aria-pressed="false">46</button>
-            </div>
-            <p class="szs__err" hidden>اختار المقاس الأول</p>
-            <div class="card__foot">
-              <span class="price" data-f="price">650 <small>ج.م</small></span>
-              <a class="order" href="https://wa.me/201000000000?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%85%D9%82%D8%A7%D8%B3%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%B3%D9%86%D9%8A%D9%83%D8%B1%D8%B2%20%D8%B1%D9%85%D8%A7%D8%AF%D9%8A%20%E2%80%94%20650%20%D8%AC.%D9%85.%0A%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%3A%20%D9%84%D8%B3%D9%87%20%D9%85%D8%A7%20%D8%A7%D8%AE%D8%AA%D8%B1%D8%AA%D9%87%D9%88%D8%B4%0A%D8%A7%D9%84%D8%B9%D9%86%D9%88%D8%A7%D9%86%3A%20" target="_blank" rel="noopener" data-name="سنيكرز رمادي" data-price="650" data-sizes="39,40,41,42,43,44,45,46" data-f="order">اطلب</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="card" data-cat="caps" data-prod="p2">
-          <div class="card__img card__img--fit">
-            <span class="badge" data-f="badge" hidden style="position:absolute;top:10px;inset-inline-start:10px;background:#14110E;color:#F6F2EA;font:700 12px/1 system-ui;padding:6px 10px;border-radius:999px;letter-spacing:.02em"></span>
-            <img src="img/caps.webp" alt="كابات قطن بأربع ألوان" width="600" height="672" loading="lazy" decoding="async" data-f="img">
-          </div>
-          <div class="card__body">
-            <h3 data-f="name">كاب قطن</h3>
-            <p class="meta" data-f="meta">مقاس واحد · بيتظبط من ورا</p>
-            <div class="card__foot">
-              <span class="price" data-f="price">180 <small>ج.م</small></span>
-              <a class="order" href="https://wa.me/201000000000?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%85%D9%82%D8%A7%D8%B3%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D9%83%D8%A7%D8%A8%20%D9%82%D8%B7%D9%86%20%E2%80%94%20180%20%D8%AC.%D9%85.%0A%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%3A%20%D9%85%D9%82%D8%A7%D8%B3%20%D9%88%D8%A7%D8%AD%D8%AF%0A%D8%A7%D9%84%D8%B9%D9%86%D9%88%D8%A7%D9%86%3A%20" target="_blank" rel="noopener" data-name="كاب قطن" data-price="180" data-sizes="مقاس واحد" data-f="order">اطلب</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="card" data-cat="bags" data-prod="p3">
-          <div class="card__img card__img--fit">
-            <span class="badge" data-f="badge" hidden style="position:absolute;top:10px;inset-inline-start:10px;background:#14110E;color:#F6F2EA;font:700 12px/1 system-ui;padding:6px 10px;border-radius:999px;letter-spacing:.02em"></span>
-            <img src="img/bag.webp" alt="شنطة كتف رمادية" width="600" height="726" loading="lazy" decoding="async" data-f="img">
-          </div>
-          <div class="card__body">
-            <h3 data-f="name">شنطة كتف</h3>
-            <p class="meta" data-f="meta">تساع لابتوب 14 بوصة · جيب سوستة جوه</p>
-            <div class="card__foot">
-              <span class="price" data-f="price">320 <small>ج.م</small></span>
-              <a class="order" href="https://wa.me/201000000000?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%85%D9%82%D8%A7%D8%B3%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%B4%D9%86%D8%B7%D8%A9%20%D9%83%D8%AA%D9%81%20%E2%80%94%20320%20%D8%AC.%D9%85.%0A%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%3A%20%D9%85%D9%82%D8%A7%D8%B3%20%D9%88%D8%A7%D8%AD%D8%AF%0A%D8%A7%D9%84%D8%B9%D9%86%D9%88%D8%A7%D9%86%3A%20" target="_blank" rel="noopener" data-name="شنطة كتف" data-price="320" data-sizes="مقاس واحد" data-f="order">اطلب</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="card" data-cat="sneakers" data-prod="p4">
-          <div class="card__img card__img--fit">
-            <span class="badge" data-f="badge" hidden style="position:absolute;top:10px;inset-inline-start:10px;background:#14110E;color:#F6F2EA;font:700 12px/1 system-ui;padding:6px 10px;border-radius:999px;letter-spacing:.02em"></span>
-            <img src="img/sneaker-red.webp" alt="سنيكرز أحمر بجلد" width="600" height="750" loading="lazy" decoding="async" data-f="img">
-          </div>
-          <div class="card__body">
-            <h3 data-f="name">سنيكرز أحمر</h3>
-            <p class="meta" data-f="meta">مقاسات <span class="n">40–45</span> · جلد طبيعي</p>
-            <div class="szs" role="group" aria-label="اختار المقاس" data-f="sizes">
-                <button type="button" class="sz" aria-pressed="false">40</button>
-                <button type="button" class="sz" aria-pressed="false">41</button>
-                <button type="button" class="sz" aria-pressed="false">42</button>
-                <button type="button" class="sz" aria-pressed="false">43</button>
-                <button type="button" class="sz" aria-pressed="false">44</button>
-                <button type="button" class="sz" aria-pressed="false">45</button>
-            </div>
-            <p class="szs__err" hidden>اختار المقاس الأول</p>
-            <div class="card__foot">
-              <span class="price" data-f="price">490 <small>ج.م</small></span>
-              <a class="order" href="https://wa.me/201000000000?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%85%D9%82%D8%A7%D8%B3%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%B3%D9%86%D9%8A%D9%83%D8%B1%D8%B2%20%D8%A3%D8%AD%D9%85%D8%B1%20%E2%80%94%20490%20%D8%AC.%D9%85.%0A%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%3A%20%D9%84%D8%B3%D9%87%20%D9%85%D8%A7%20%D8%A7%D8%AE%D8%AA%D8%B1%D8%AA%D9%87%D9%88%D8%B4%0A%D8%A7%D9%84%D8%B9%D9%86%D9%88%D8%A7%D9%86%3A%20" target="_blank" rel="noopener" data-name="سنيكرز أحمر" data-price="490" data-sizes="40,41,42,43,44,45" data-f="order">اطلب</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="card" data-cat="tees" data-prod="p5">
-          <div class="card__img">
-            <span class="badge" data-f="badge" hidden style="position:absolute;top:10px;inset-inline-start:10px;background:#14110E;color:#F6F2EA;font:700 12px/1 system-ui;padding:6px 10px;border-radius:999px;letter-spacing:.02em"></span>
-            <img src="img/tee.webp" alt="تيشيرت قطن أبيض" width="600" height="600" loading="lazy" decoding="async" data-f="img">
-          </div>
-          <div class="card__body">
-            <h3 data-f="name">تيشيرت قطن أبيض</h3>
-            <p class="meta" data-f="meta">S لـ XXL · قطن 100%، تقيل شوية</p>
-            <div class="szs" role="group" aria-label="اختار المقاس" data-f="sizes">
-                <button type="button" class="sz" aria-pressed="false">S</button>
-                <button type="button" class="sz" aria-pressed="false">M</button>
-                <button type="button" class="sz" aria-pressed="false">L</button>
-                <button type="button" class="sz" aria-pressed="false">XL</button>
-                <button type="button" class="sz" aria-pressed="false">XXL</button>
-            </div>
-            <p class="szs__err" hidden>اختار المقاس الأول</p>
-            <div class="card__foot">
-              <span class="price" data-f="price">250 <small>ج.م</small></span>
-              <a class="order" href="https://wa.me/201000000000?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%85%D9%82%D8%A7%D8%B3%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%AA%D9%8A%D8%B4%D9%8A%D8%B1%D8%AA%20%D9%82%D8%B7%D9%86%20%D8%A3%D8%A8%D9%8A%D8%B6%20%E2%80%94%20250%20%D8%AC.%D9%85.%0A%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%3A%20%D9%84%D8%B3%D9%87%20%D9%85%D8%A7%20%D8%A7%D8%AE%D8%AA%D8%B1%D8%AA%D9%87%D9%88%D8%B4%0A%D8%A7%D9%84%D8%B9%D9%86%D9%88%D8%A7%D9%86%3A%20" target="_blank" rel="noopener" data-name="تيشيرت قطن أبيض" data-price="250" data-sizes="S,M,L,XL,XXL" data-f="order">اطلب</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="card" data-cat="looks" data-prod="p6">
-          <div class="card__img">
-            <span class="badge" data-f="badge" hidden style="position:absolute;top:10px;inset-inline-start:10px;background:#14110E;color:#F6F2EA;font:700 12px/1 system-ui;padding:6px 10px;border-radius:999px;letter-spacing:.02em"></span>
-            <img src="img/look.webp" alt="لوك كامل: تيشيرت وبنطلون وبوت ونضارة" width="600" height="600" loading="lazy" decoding="async" data-f="img">
-          </div>
-          <div class="card__body">
-            <h3 data-f="name">لوك كامل</h3>
-            <p class="meta" data-f="meta">تيشيرت + بنطلون + بوت + نضارة</p>
-            <div class="szs" role="group" aria-label="اختار المقاس" data-f="sizes">
-                <button type="button" class="sz" aria-pressed="false">S</button>
-                <button type="button" class="sz" aria-pressed="false">M</button>
-                <button type="button" class="sz" aria-pressed="false">L</button>
-                <button type="button" class="sz" aria-pressed="false">XL</button>
-                <button type="button" class="sz" aria-pressed="false">XXL</button>
-            </div>
-            <p class="szs__err" hidden>اختار المقاس الأول</p>
-            <div class="card__foot">
-              <span class="price" data-f="price"><span class="n">1,450</span> <small>ج.م</small></span>
-              <a class="order" href="https://wa.me/201000000000?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%85%D9%82%D8%A7%D8%B3%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D9%84%D9%88%D9%83%20%D9%83%D8%A7%D9%85%D9%84%20%E2%80%94%201450%20%D8%AC.%D9%85.%0A%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%3A%20%D9%84%D8%B3%D9%87%20%D9%85%D8%A7%20%D8%A7%D8%AE%D8%AA%D8%B1%D8%AA%D9%87%D9%88%D8%B4%0A%D8%A7%D9%84%D8%B9%D9%86%D9%88%D8%A7%D9%86%3A%20" target="_blank" rel="noopener" data-name="لوك كامل" data-price="1450" data-sizes="S,M,L,XL,XXL" data-f="order">اطلب</a>
-            </div>
-          </div>
-        </article>
-
-      </div>
-      <p class="grid__note" id="gridNote" hidden data-t="t.products.9">مفيش حاجات في القسم ده دلوقتي. جرّب «الكل».</p>
-    </div>
-  </section>
-
-  <section class="sec sec--alt" id="sizes">
-    <div class="wrap">
-      <div class="sec__head">
-        <h2 data-t="t.sizes.1">المقاسات</h2>
-        <p data-t="t.sizes.2">قيس على حاجة عندك مظبوطة، وشوف مقاسك في الجدول.</p>
-      </div>
-
-      <table class="sizes">
-        <thead>
-          <tr><th scope="col" data-t="t.sizes.3">المقاس</th><th scope="col" data-t="t.sizes.4">الصدر (سم)</th><th scope="col" data-t="t.sizes.5">الوسط (سم)</th></tr>
-        </thead>
-        <tbody>
-          <tr><th scope="row" data-t="t.sizes.6">S</th><td><span class="n" data-t="t.sizes.7">92–96</span></td><td><span class="n" data-t="t.sizes.8">76–80</span></td></tr>
-          <tr><th scope="row" data-t="t.sizes.9">M</th><td><span class="n" data-t="t.sizes.10">96–100</span></td><td><span class="n" data-t="t.sizes.11">80–84</span></td></tr>
-          <tr><th scope="row" data-t="t.sizes.12">L</th><td><span class="n" data-t="t.sizes.13">100–106</span></td><td><span class="n" data-t="t.sizes.14">84–90</span></td></tr>
-          <tr><th scope="row" data-t="t.sizes.15">XL</th><td><span class="n" data-t="t.sizes.16">106–112</span></td><td><span class="n" data-t="t.sizes.17">90–96</span></td></tr>
-          <tr><th scope="row" data-t="t.sizes.18">XXL</th><td><span class="n" data-t="t.sizes.19">112–118</span></td><td><span class="n" data-t="t.sizes.20">96–102</span></td></tr>
-        </tbody>
-      </table>
-
-      <p class="note" data-t="t.sizes.21">لو بين مقاسين، خد الأكبر. الكوتشي من 39 لـ 46، والسنيكرز بيمشي على المقاس بالظبط.</p>
-      <p class="note" data-t="t.sizes.22">مقاسك مش في الجدول أو خلص من المخزن؟ ابعتهولنا على واتساب. بنجيبه في 3 لـ 5 أيام، وبنكلمك أول ما يوصل قبل ما نبعته.</p>
-    </div>
-  </section>
-
-  <section class="sec" id="order">
-    <div class="wrap">
-      <div class="sec__head">
-        <h2 data-t="t.order.1">إزاي تطلب</h2>
-        <p data-t="t.order.2">الطلب كله رسالة واحدة على واتساب. مفيش تسجيل ولا حساب.</p>
-      </div>
-      <ol class="steps">
-        <li><span class="steps__n" data-t="t.order.3">1</span><div><h3 data-t="t.order.4">اختار الحاجة والمقاس</h3><p data-t="t.order.5">من فوق، أو ابعتلنا صورة الحاجة اللي عاجبتك.</p></div></li>
-        <li><span class="steps__n" data-t="t.order.6">2</span><div><h3 data-t="t.order.7">اضغط «اطلب»</h3><p data-t="t.order.8">هيتفتح واتساب برسالة فيها اسم الحاجة وسعرها. اكتب مقاسك وعنوانك وابعت.</p></div></li>
-        <li><span class="steps__n" data-t="t.order.9">3</span><div><h3 data-t="t.order.10">بنأكد ونوصّل</h3><p>بنرد عليك نأكد المقاس والعنوان ومصاريف التوصيل، والحاجة توصلك في <span class="n" data-t="t.order.11">2–4</span> أيام عمل داخل إسكندرية، وتدفع عند الاستلام.</p></div></li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="sec sec--alt" id="delivery">
-    <div class="wrap">
-      <div class="sec__head">
-        <h2 data-t="t.delivery.1">التوصيل</h2>
-        <p data-t="t.delivery.2">بنشحن من الفرع في العطارين.</p>
-      </div>
-      <ul class="ticks">
-        <li>داخل إسكندرية: من <span class="n" data-t="t.delivery.3">2–4</span> أيام عمل من يوم ما نأكد الطلب.</li>
-        <li data-t="t.delivery.4">باقي محافظات مصر: بنظبط الميعاد والمصاريف معاك على واتساب قبل الشحن.</li>
-        <li data-t="t.delivery.5">بنكلمك على واتساب قبل ما نبعته، نأكد المقاس والعنوان.</li>
-        <li data-t="t.delivery.6">الدفع عند الاستلام.</li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="sec" id="exchange">
-    <div class="wrap">
-      <div class="sec__head">
-        <h2 data-t="t.exchange.1">الاستبدال</h2>
-      </div>
-      <ul class="ticks">
-        <li data-t="t.exchange.2">14 يوم من يوم ما تستلم الحاجة، وبالفاتورة.</li>
-        <li data-t="t.exchange.3">المنتج المقبول للاستبدال: التاج والاستيكر زي ما هما، والحاجة ما اتلبستش ولا اتغسلتش، ومفيش ريحة عطر أو آثار استخدام.</li>
-        <li data-t="t.exchange.4">بنستبدل بمقاس أو لون تاني، مرة واحدة، ومجاني من الفرع.</li>
-        <li data-t="t.exchange.5">مفيش استرجاع فلوس. لو المقاس اللي عايزه خلص، بنجيبه في 3 لـ 5 أيام أو تختار حاجة تانية بنفس السعر.</li>
-        <li data-t="t.exchange.6">لو الحاجة وصلتك غلط أو فيها عيب، التوصيل علينا. لو عايز تغيّر مقاسك انت، بنرتّب التوصيل معاك على واتساب.</li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="sec sec--alt" id="visit">
-    <div class="wrap">
-      <div class="sec__head">
-        <h2 data-t="t.visit.1">الفرع</h2>
-        <p data-t="t.visit.2">تعالى شوف الحاجة في إيدك قبل ما تشتري.</p>
-      </div>
-
-      <div class="visit">
-        <img class="visit__img" src="img/shop.webp" alt="داخل محل مقاس" width="900" height="601" loading="lazy" decoding="async" data-img="i2">
-        <div class="visit__body">
-          <p class="visit__addr" data-t="t.visit.3">27 شارع سعد زغلول، العطارين، إسكندرية</p>
-          <dl class="hours">
-            <div><dt data-t="t.visit.4">السبت – الخميس</dt><dd data-t="t.visit.5">11 الصبح – 10 بالليل</dd></div>
-            <div><dt data-t="t.visit.6">الجمعة</dt><dd data-t="t.visit.7">2 العصر – 10 بالليل</dd></div>
-          </dl>
-          <div class="visit__cta">
-            <a class="btn" href="https://wa.me/201000000000" target="_blank" rel="noopener" data-t="t.visit.8">واتساب</a>
-            <a class="btn btn--ghost" href="tel:+201000000000"><span class="n" data-t="t.visit.9">0100 000 0000</span></a>
-          </div>
-          <a class="maplink" href="https://maps.google.com/?q=%D8%B4%D8%A7%D8%B1%D8%B9+%D8%B3%D8%B9%D8%AF+%D8%B2%D8%BA%D9%84%D9%88%D9%84+%D8%A7%D9%84%D8%B9%D8%B7%D8%A7%D8%B1%D9%8A%D9%86+%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9" target="_blank" rel="noopener"><span data-t="t.visit.10">افتح المكان على الخريطة ↗</span></a>
+      <div class="reveal">
+        <span class="small">لبس يومي · العطارين، إسكندرية</span>
+        <h1>هدوم تلبسها <span>كل يوم</span>.</h1>
+        <p>قطن وكتان، مقاسات من S لـ XXL، وأسعار من ١٥٠ جنيه. مش لبس مناسبات — ده اللي بتلبسه وتغسله وتلبسه تاني.</p>
+        <div class="hero-actions">
+          <a class="btn btn--solid" href="#products">شوف المنتجات</a>
+          <a class="btn btn--ghost" href="#delivery">الفرع والمواعيد</a>
         </div>
       </div>
+      <div class="heroShot reveal">
+        <img src="img/hero.webp" alt="لوك كامل: تيشيرت وبنطلون وسنيكرز" width="1000" height="1250" style="width:100%;height:auto" fetchpriority="high">
+      </div>
     </div>
   </section>
 
+  <div class="ticker">
+    <div class="wrap">
+      <span>توصيل ٢–٤ أيام عمل داخل إسكندرية</span>
+      <span>دفع عند الاستلام</span>
+      <span>استبدال ١٤ يوم بالفاتورة</span>
+      <span>مقاسات S–XXL · كوتشي ٣٩–٤٦</span>
+    </div>
+  </div>
+
+  <section id="products">
+    <div class="wrap">
+      <div class="head reveal">
+        <div>
+          <span class="small">المنتجات</span>
+          <h2 style="margin-top:8px">اللي موجود في المحل</h2>
+          <p>اختار المقاس واضغط «اطلب»، والرسالة بتوصلنا على واتساب على طول.</p>
+        </div>
+      </div>
+      <div class="chips" id="chips">
+        <button class="chip on" data-cat="all">الكل</button>
+        <button class="chip" data-cat="sneakers">سنيكرز</button>
+        <button class="chip" data-cat="caps">كابات</button>
+        <button class="chip" data-cat="bags">شنط</button>
+        <button class="chip" data-cat="tees">تيشيرتات</button>
+        <button class="chip" data-cat="looks">لوك كامل</button>
+      </div>
+      <div class="grid" id="grid">
+        <article class="card reveal" data-cat="sneakers">
+          <figure><img src="img/sneaker-grey.webp" alt="سنيكرز رمادي شبك" loading="lazy"></figure>
+          <div class="body">
+            <h3>سنيكرز رمادي</h3>
+            <span class="spec">مقاسات ٣٩–٤٦ · شبك بيتنفس</span>
+            <div class="sizes" data-sizes="39,40,41,42,43,44,45,46"></div>
+            <div class="foot"><span class="price">٦٥٠ <small>ج.م</small></span><button class="buy" data-item="سنيكرز رمادي">اطلب</button></div>
+          </div>
+        </article>
+        <article class="card reveal" data-cat="caps">
+          <figure><img src="img/caps.webp" alt="كاب قطن" loading="lazy"></figure>
+          <div class="body">
+            <h3>كاب قطن</h3>
+            <span class="spec">مقاس واحد · بيتظبط من ورا</span>
+            <div class="sizes" data-sizes="واحد"></div>
+            <div class="foot"><span class="price">١٨٠ <small>ج.م</small></span><button class="buy" data-item="كاب قطن">اطلب</button></div>
+          </div>
+        </article>
+        <article class="card reveal" data-cat="bags">
+          <figure><img src="img/bag.webp" alt="شنطة كتف" loading="lazy"></figure>
+          <div class="body">
+            <h3>شنطة كتف</h3>
+            <span class="spec">تساع لابتوب ١٤ بوصة · جيب سوستة جوه</span>
+            <div class="sizes" data-sizes="واحد"></div>
+            <div class="foot"><span class="price">٣٢٠ <small>ج.م</small></span><button class="buy" data-item="شنطة كتف">اطلب</button></div>
+          </div>
+        </article>
+        <article class="card reveal" data-cat="sneakers">
+          <figure><img src="img/sneaker-red.webp" alt="سنيكرز أحمر جلد" loading="lazy"></figure>
+          <div class="body">
+            <h3>سنيكرز أحمر</h3>
+            <span class="spec">مقاسات ٤٠–٤٥ · جلد طبيعي</span>
+            <div class="sizes" data-sizes="40,41,42,43,44,45"></div>
+            <div class="foot"><span class="price">٤٩٠ <small>ج.م</small></span><button class="buy" data-item="سنيكرز أحمر">اطلب</button></div>
+          </div>
+        </article>
+        <article class="card reveal" data-cat="tees">
+          <figure><img src="img/tee.webp" alt="تيشيرت قطن أبيض" loading="lazy"></figure>
+          <div class="body">
+            <h3>تيشيرت قطن أبيض</h3>
+            <span class="spec">S لـ XXL · قطن ١٠٠٪، تقيل شوية</span>
+            <div class="sizes" data-sizes="S,M,L,XL,XXL"></div>
+            <div class="foot"><span class="price">٢٥٠ <small>ج.م</small></span><button class="buy" data-item="تيشيرت قطن أبيض">اطلب</button></div>
+          </div>
+        </article>
+        <article class="card reveal" data-cat="looks">
+          <figure><img src="img/look.webp" alt="لوك كامل" loading="lazy"></figure>
+          <div class="body">
+            <h3>لوك كامل</h3>
+            <span class="spec">تيشيرت + بنطلون + بوت + نضارة</span>
+            <div class="sizes" data-sizes="S,M,L,XL,XXL"></div>
+            <div class="foot"><span class="price">١٬٤٥٠ <small>ج.م</small></span><button class="buy" data-item="لوك كامل">اطلب</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sizesec" id="sizes">
+    <div class="wrap">
+      <div class="head reveal">
+        <div>
+          <span class="small">المقاسات</span>
+          <h2 style="margin-top:8px">قيس على حاجة عندك مظبوطة</h2>
+          <p>الجدول ده بمقاسات التيشيرت والهودي. لو بين مقاسين، خد الأكبر.</p>
+        </div>
+      </div>
+      <table class="tbl reveal">
+        <thead><tr><th>المقاس</th><th>الصدر (سم)</th><th>الوسط (سم)</th></tr></thead>
+        <tbody>
+          <tr><td>S</td><td>٩٢–٩٦</td><td>٧٦–٨٠</td></tr>
+          <tr><td>M</td><td>٩٦–١٠٠</td><td>٨٠–٨٤</td></tr>
+          <tr><td>L</td><td>١٠٠–١٠٦</td><td>٨٤–٩٠</td></tr>
+          <tr><td>XL</td><td>١٠٦–١١٢</td><td>٩٠–٩٦</td></tr>
+          <tr><td>XXL</td><td>١١٢–١١٨</td><td>٩٦–١٠٢</td></tr>
+        </tbody>
+      </table>
+      <p class="note">الكوتشي من ٣٩ لـ ٤٦، والقياس بالـ EU. لو مش متأكد، ابعتلنا مقاسك المعتاد على واتساب وإحنا نقولك.</p>
+    </div>
+  </section>
+
+  <section id="delivery">
+    <div class="wrap">
+      <div class="infogrid reveal">
+        <div><b>توصيل ٢–٤ أيام عمل</b><span>داخل إسكندرية، والشحن للمحافظات بيتم في ٤–٦ أيام.</span></div>
+        <div><b>الدفع عند الاستلام</b><span>بتدفع لما يوصلك، والشحن مجاني فوق ١٬٥٠٠ جنيه.</span></div>
+        <div><b>استبدال ١٤ يوم</b><span>بفاتورة الشراء، والتيكت سليم. المقاس أو اللون مش عاجبك، بنستبدله.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="order" id="order">
+    <div class="wrap">
+      <div class="reveal">
+        <span class="small" style="color:var(--lime)">الطلب</span>
+        <h2 style="margin-top:8px">اختار المقاس وابعت.</h2>
+        <p>الطلب بيوصلك على واتساب، وإحنا بنأكد المقاس واللون قبل ما نبعته. مفيش دفع أونلاين.</p>
+        <ul>
+          <li>تأكيد على واتساب قبل الشحن</li>
+          <li>الدفع عند الاستلام</li>
+          <li>استبدال خلال ١٤ يوم</li>
+        </ul>
+      </div>
+      <form id="orderForm" novalidate class="reveal">
+        <div class="two">
+          <div class="field"><label for="f-name">الاسم</label><input id="f-name" required placeholder="اسمك"></div>
+          <div class="field"><label for="f-phone">الموبايل (واتساب)</label><input id="f-phone" inputmode="tel" required placeholder="01xxxxxxxxx"></div>
+        </div>
+        <div class="two">
+          <div class="field"><label for="f-item">المنتج</label>
+            <select id="f-item">
+              <option>سنيكرز رمادي — ٦٥٠ ج.م</option>
+              <option>كاب قطن — ١٨٠ ج.م</option>
+              <option>شنطة كتف — ٣٢٠ ج.م</option>
+              <option>سنيكرز أحمر — ٤٩٠ ج.م</option>
+              <option>تيشيرت قطن أبيض — ٢٥٠ ج.م</option>
+              <option>لوك كامل — ١٬٤٥٠ ج.م</option>
+            </select>
+          </div>
+          <div class="field"><label for="f-size">المقاس</label><input id="f-size" placeholder="M / 42 / واحد"></div>
+        </div>
+        <div class="field"><label for="f-note">ملاحظة (اختياري)</label><textarea id="f-note" rows="2" placeholder="اللون أو أي تفاصيل"></textarea></div>
+        <button type="submit">ابعت الطلب</button>
+        <div class="done" id="done" role="status" aria-live="polite"><b>وصلنا طلبك</b><p id="doneText"></p></div>
+      </form>
+    </div>
+  </section>
 </main>
 
-<footer class="foot">
-  <div class="wrap foot__in">
-    <span class="brand brand--sm">مقاس<span class="brand__dot" data-t="t.footer-foot.1">.</span></span>
-    <span data-t="t.footer-foot.2">إسكندرية · من 2019</span>
+<footer>
+  <div class="wrap">
+    <div><b>مقاس</b> — العطارين، إسكندرية</div>
+    <div>هدوم يومية · توصيل ٢–٤ أيام · دفع عند الاستلام<br><span class="demo">موقع ديمو — الأسعار والبيانات تجريبية للعرض.</span></div>
   </div>
 </footer>
 
-<script src="data.js?v=3"></script>
-<script src="site.js?v=3"></script>
-<script src="script.js?v=7"></script>
+<script>
+(function(){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.1});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+
+  document.querySelectorAll('.sizes').forEach(function(box){
+    var list=(box.getAttribute('data-sizes')||'').split(',');
+    list.forEach(function(s,i){
+      var b=document.createElement('button');
+      b.type='button'; b.className='sz'+(i===0?' on':''); b.textContent=s;
+      b.addEventListener('click',function(){
+        box.querySelectorAll('.sz').forEach(function(x){x.classList.remove('on');});
+        b.classList.add('on');
+      });
+      box.appendChild(b);
+    });
+  });
+
+  var sel=document.getElementById('f-item');
+  document.querySelectorAll('.buy').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.getAttribute('data-item');
+      Array.prototype.forEach.call(sel.options,function(o){if(o.text.indexOf(item)===0){sel.selectedIndex=o.index;}});
+      var card=btn.closest('.card');
+      var on=card.querySelector('.sz.on');
+      if(on){document.getElementById('f-size').value=on.textContent;}
+      document.getElementById('order').scrollIntoView({behavior:'smooth'});
+      document.getElementById('f-name').focus({preventScroll:true});
+    });
+  });
+
+  document.querySelectorAll('.chip').forEach(function(c){
+    c.addEventListener('click',function(){
+      document.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on');});
+      c.classList.add('on');
+      var cat=c.getAttribute('data-cat');
+      document.querySelectorAll('#grid .card').forEach(function(card){
+        card.style.display=(cat==='all'||card.getAttribute('data-cat')===cat)?'flex':'none';
+      });
+    });
+  });
+
+  var f=document.getElementById('orderForm');
+  f.addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var n=document.getElementById('f-name').value.trim(), p=document.getElementById('f-phone').value.trim();
+    if(!n||p.replace(/\D/g,'').length<8){(!n?document.getElementById('f-name'):document.getElementById('f-phone')).focus();return;}
+    var size=document.getElementById('f-size').value.trim();
+    document.getElementById('doneText').textContent='شكرًا '+n+'، طلبك ('+sel.value+(size?' — مقاس '+size:'')+') اتسجل. هنبعتلك على واتساب '+p+' لتأكيد المقاس واللون قبل الشحن.';
+    document.getElementById('done').classList.add('on');
+    f.querySelectorAll('.field,button[type=submit]').forEach(function(el){el.style.display='none';});
+  });
+})();
+</script>
 </body>
 </html>
